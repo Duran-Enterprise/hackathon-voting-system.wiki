@@ -3,10 +3,10 @@
 Hackathon-Voting-System is a basic and straightforward method used to conduct elections and polls.It is often employed in small organizations, clubs, and community groups to make collective decisions.This wiki provides an overview of the key features, steps, and advantages of the Simple Voting System.
 
 ## Key features
-* 👍User-Friendly Interface: Simple voting systems offer an intuitive and easy-to-navigate interface, making it straightforward for voters to cast their ballots without the need for extensive training or guidance.
-* ⚡Quick Results: Simple voting systems provide timely results, allowing for faster decision-making and immediate feedback on the outcome.
-* 🕸Scalability: Whether used for small-scale community decisions or larger elections, simple voting systems are often scalable to accommodate different sizes and types of voting events.
-* 💵Cost-Effective: These systems are often cost-effective and do not require significant resources, making them suitable for various organizations and groups.
+* 📄**Create Poll**: Users can generate new polls with questions and answer options, along with settings like duration and visibility.
+* 📊**Display Available Polls**: The system presents a list of polls for users to browse, featuring questions, answer choices, and poll details.
+* 📝**Vote on Polls**: Users can vote in polls by selecting one answer choice, ensuring they can only vote once per poll.
+* ✅Display Results: After voting, users can view the poll's results, showing the total votes, percentage per choice, and a graphical representation.
 * 🔐Transparency and Accountability: The systems maintain transparency throughout the process, enabling participants to observe the voting process and trust the accuracy of the results.
 
 
